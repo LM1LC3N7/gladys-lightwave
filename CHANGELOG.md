@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-08
+
 ### Changed
 
 - Trademark notice for Lightwave (no logo: none found on the official site)
@@ -61,7 +63,8 @@ the notes of the version's GitHub Release.
   401/403/429/5xx handling with persisted stops and pauses; badges; the
   "Test the connection" button; docs en/fr; cover.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-lightwave/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-lightwave/compare/v0.1.4...HEAD
+[0.1.4]: https://github.com/LM1LC3N7/gladys-lightwave/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-lightwave/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-lightwave/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-lightwave/releases/tag/v0.1.1
