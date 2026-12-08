@@ -185,3 +185,5 @@ the tokens change), kept while the device is in Gladys). Never a token: the bear
 token lives in memory, the refresh token in the Gladys configuration. The
 device and feature ids of Lightwave are the identifiers of the Gladys
 devices. Nothing is sent anywhere but to Lightwave.
+
+Lightwave and its logo are trademarks of Lightwaverf Technology Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Lightwaverf Technology Ltd.

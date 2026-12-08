@@ -205,3 +205,5 @@ Gladys). Jamais un jeton : le jeton porteur vit en mémoire, le jeton de
 rafraîchissement dans la configuration de Gladys. Les identifiants Lightwave
 des appareils et des fonctionnalités sont les identifiants des appareils
 Gladys. Rien n'est envoyé ailleurs qu'à Lightwave.
+
+Lightwave et son logo sont des marques de Lightwaverf Technology Ltd. Cette intégration est non officielle, sans lien avec Lightwaverf Technology Ltd ni approuvée par Lightwaverf Technology Ltd.

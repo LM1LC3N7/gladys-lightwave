@@ -166,3 +166,4 @@ up to date at the end of every milestone.
 - The scales: `temperature`/`targetTemperature` ×10 on every device,
   `power` in W, `batteryLevel` in %, `windowPosition` 1 = open,
   `valveLevel` and `callForHeat` on real valves and thermostats.
+- 2026-12-08 — Logo: not found; https://lightwaverf.com header is text only (no logo image, no press kit; only a favicon); terms https://lightwaverf.com/policies/terms-of-service name the company Lightwaverf Technology Ltd (read there, used as holder).

@@ -71,3 +71,5 @@ target temperature. No code taken beyond these facts.
   [gladys-iskra](https://github.com/LM1LC3N7/gladys-iskra) (Apache-2.0, same
   author as this integration): the structure of the module, the transport,
   the publisher, the store and the clock model are theirs.
+
+Lightwave and its logo are trademarks of Lightwaverf Technology Ltd. This integration is unofficial and is not affiliated with, endorsed or sponsored by Lightwaverf Technology Ltd.
